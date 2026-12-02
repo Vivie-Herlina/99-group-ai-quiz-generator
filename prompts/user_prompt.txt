@@ -1,0 +1,16 @@
+
+Create a property industry knowledge quiz.
+
+Topic: {topic}
+Difficulty: {difficulty}
+Number of questions: {num_questions}
+
+Generate practical questions about the property industry.
+
+For every question, provide:
+- Question
+- Four answer options (A, B, C, D)
+- Correct answer
+- Explanation
+
+Make the quiz educational and relevant to 99 Group employees.
