@@ -72,20 +72,33 @@ The actual prompts are available in:
 - `prompts/system_prompt.txt`
 - `prompts/user_prompt.txt`
 
+
 ## 6. Testing Results
 
 Testing was conducted to verify the application's main features and expected behavior.
 
 | Test Case | Expected Result | Actual Result | Status |
 |---|---|---|---|
-| Generate quiz with a valid topic | Questions are generated | [Fill after testing] | [Pending] |
-| Empty topic | Warning message appears | [Fill after testing] | [Pending] |
-| Select difficulty level | Selected level is applied | [Fill after testing] | [Pending] |
-| Select question count | Requested number of questions is generated | [Fill after testing] | [Pending] |
-| Submit all correct answers | Score is 100% | [Fill after testing] | [Pending] |
-| Submit all incorrect answers | Score is 0% | [Fill after testing] | [Pending] |
-| Submit incomplete answers | Warning message appears | [Fill after testing] | [Pending] |
-| Create a new quiz | Previous quiz is reset | [Fill after testing] | [Pending] |
+| Generate quiz with a valid topic | Quiz questions are generated based on the entered topic. | Successfully generated 3 questions about Property Investment. | Pass |
+| Submit an empty topic | A warning message appears asking the user to enter a topic. | A warning message appeared when the topic field was left empty. | Pass |
+| Select difficulty level | Generated questions follow the selected difficulty level (Easy, Medium, or Hard). | All three difficulty levels were successfully selected and used to generate quizzes. | Pass |
+| Select question count | The application generates the exact requested number of questions (3, 5, 7, or 10). | All selected question counts were successfully generated as requested. | Pass |
+| Submit all correct answers | The application displays a score of 100%. | Successfully displayed a score of 100% when all answers were correct. | Pass |
+| Submit all incorrect answers | The application displays a score of 0%. | Successfully displayed a score of 0% when all answers were incorrect. | Pass |
+| Submit incomplete answers | A warning message appears when one or more questions are unanswered. | A warning message appeared when some questions were left unanswered. | Pass |
+| Create a new quiz | The previous quiz and answers are reset. | Successfully reset the previous quiz and allowed a new quiz to be generated. | Pass |
+
+### Testing Summary
+
+| Metric | Result |
+|---|---|
+| Total Test Cases | 8 |
+| Passed | 8 |
+| Failed | 0 |
+| Pending | 0 |
+
+All 8 test cases passed successfully. The application performed as expected during the testing process.
+
 
 ## 7. Project Structure
 
@@ -135,7 +148,7 @@ Testing was conducted to verify the application's main features and expected beh
 4. Create a `.env` file in the project root directory:
 
    ```env
-   GEMINI_API_KEY=GEMINI_API_KEY
+   GEMINI_API_KEY=your_actual_api_key
    GEMINI_MODEL=gemini-3.5-flash-lite
    ```
 
