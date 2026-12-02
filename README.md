@@ -11,6 +11,14 @@ The application uses Google's Gemini AI to generate multiple-choice questions, a
 
 Users can complete the quiz, submit their answers, view their scores, and review explanations to support their learning.
 
+## 🚀 Live Demo
+
+Try the live application here:
+
+[99 Group AI Quiz Generator – Live Demo](https://99-group-ai-quiz-generator-8eicixuw3k7wqfixe3btep.streamlit.app/)
+
+The application is publicly accessible and allows users to generate property industry quizzes, answer questions, view their scores, and review explanations.
+
 ## 2. Features
 
 - **Custom Topic Input:** Generate quizzes based on a user-provided property industry topic.
