@@ -117,7 +117,7 @@ Testing was conducted to verify the application's main features and expected beh
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/Vivie-Herlina/99-group-ai-quiz-generator.git
    ```
 
 2. Navigate to the project directory:
